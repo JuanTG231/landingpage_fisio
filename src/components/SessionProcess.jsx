@@ -36,8 +36,8 @@ export default function SessionProcess() {
 
                         <div className="space-y-8">
                             {steps.map((step, index) => (
-                                <div key={index} className="flex items-center gap-6 group">
-                                    <div className="flex-shrink-0 w-16 h-16 rounded-full border-2 border-cream-dark flex items-center justify-center text-accent group-hover:border-accent group-hover:bg-accent group-hover:text-white transition-all duration-300">
+                                <div key={index} className="flex items-center gap-6 group cursor-default">
+                                    <div className="flex-shrink-0 w-16 h-16 rounded-full border-2 border-cream-dark flex items-center justify-center text-accent group-hover:border-accent group-hover:bg-accent group-hover:text-white group-active:border-accent group-active:bg-accent group-active:text-white transition-all duration-300">
                                         {step.icon}
                                     </div>
                                     <div>

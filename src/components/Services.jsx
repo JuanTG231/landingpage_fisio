@@ -34,8 +34,8 @@ export default function Services() {
 
                 <div className="grid md:grid-cols-4 gap-8">
                     {services.map((service, index) => (
-                        <div key={index} className="group p-6 hover:bg-white hover:shadow-xl transition-all duration-300 rounded-sm">
-                            <div className="w-16 h-16 mx-auto mb-6 flex items-center justify-center rounded-full bg-cream-dark text-primary group-hover:bg-accent group-hover:text-white transition-colors border border-accent/20">
+                        <div key={index} className="group p-6 hover:bg-white hover:shadow-xl active:bg-white active:scale-95 transition-all duration-300 rounded-sm">
+                            <div className="w-16 h-16 mx-auto mb-6 flex items-center justify-center rounded-full bg-cream-dark text-primary group-hover:bg-accent group-hover:text-white group-active:bg-accent group-active:text-white transition-colors border border-accent/20">
                                 {service.icon}
                             </div>
                             <h3 className="font-serif text-xl text-primary mb-3">{service.title}</h3>
